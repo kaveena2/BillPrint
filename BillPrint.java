@@ -24,7 +24,31 @@ class BillPrint{
    
   
 		System.out.println("\n================================================================================== \n"); 
+
+		System.out.print("\nBasmathi Qty(Kg) : "); 
+  int basamthiQTY = input.nextInt(); 
+     
+  System.out.print("\nDhal Qty(Kg) : "); 
+  int dhalQTY = input.nextInt(); 
    
+  System.out.print("\nSugar Qty(Kg) : "); 
+  int sugarQTY = input.nextInt(); 
+   
+  System.out.print("\nHighland Qty : "); 
+  int highlandQTY = input.nextInt(); 
+   
+  System.out.print("\nYoghurt Qty : "); 
+  int YoghurtQTY = input.nextInt(); 
+   
+  System.out.print("\nflour Qty : "); 
+  int flourQTY = input.nextInt(); 
+   
+  System.out.print("\nSoap Qty : "); 
+  int SoapQTY = input.nextInt(); 
+   
+  System.out.println(); 
+   
+
 
 	}              
 
