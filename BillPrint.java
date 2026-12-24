@@ -12,6 +12,20 @@ class BillPrint{
 		System.out.println("=================================================================================");       
 		Scanner input=new Scanner(System.in);
 
+		 System.out.print("Enter Customer Phone NO : "); 
+  		 String customerPhoneNo = input.nextLine(); 
+   
+  		 System.out.println(); 
+ 
+   
+  //Get User Name 
+ 		 System.out.print("Enter Customer Name : "); 
+ 		 String customerName = input.nextLine(); 
+   
+  
+		System.out.println("\n================================================================================== \n"); 
+   
+
 	}              
 
 }
