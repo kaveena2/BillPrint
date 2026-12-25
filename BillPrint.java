@@ -71,8 +71,9 @@ class BillPrint{
   //Calculate Total 
   double total = basmathiTotal + dhalTotal + sugarTotal + highlandTotal + YoghurtTotal + flourTotal + SoapTotal; 
    
+  //Calculate Discount;   
+  double discount = total * 0.1; 
   
-
    
 
 
