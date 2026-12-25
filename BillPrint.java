@@ -73,6 +73,12 @@ class BillPrint{
    
   //Calculate Discount;   
   double discount = total * 0.1; 
+
+   
+  //calculate price 
+  double price = total - discount; 
+   
+
   
    
 
