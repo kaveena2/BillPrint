@@ -78,6 +78,15 @@ class BillPrint{
   //calculate price 
   double price = total - discount; 
    
+ System.out.println("+------------------------------------------------------------------+"); 
+  System.out.println("|                 _   __   __           _____ _______              |");  
+  System.out.println("|                (_) |  \\ /  |    /\\   |  __ \\__   __|             |"); 
+  System.out.println("|                 _  | \\   / |   /  \\  | |__) | | |                |"); 
+  System.out.println("|                | | | |\\ /| |  / /\\ \\ |  _  /  | |                |"); 
+  System.out.println("|                | | | |   | | / ____ \\| | \\ \\  | |                |"); 
+  System.out.println("|                |_| |_|   |_|/_/    \\_\\_|  \\_\\ |_|                |"); 
+  System.out.println("|                     225,Galle Road,Panadura.                     |"); 
+  System.out.println("|                                                                  |"); 
 
   
    
