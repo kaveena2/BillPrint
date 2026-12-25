@@ -57,6 +57,17 @@ class BillPrint{
   double flourPrice = 340.00; 
   double SoapPrice = 190.00; 
    
+ //calculate item total price 
+ 
+   
+  double basmathiTotal = 125 * 10; 
+  double dhalTotal = dhalPrice * dhalQTY; 
+  double sugarTotal = sugarPrice * sugarQTY; 
+  double highlandTotal = highlandPrice * highlandQTY; 
+  double YoghurtTotal = YoghurtPrice * YoghurtQTY; 
+  double flourTotal = flourPrice * flourQTY; 
+  double SoapTotal = SoapPrice * SoapQTY; 
+   
 
    
 
