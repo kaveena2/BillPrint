@@ -88,6 +88,62 @@ class BillPrint{
   System.out.println("|                     225,Galle Road,Panadura.                     |"); 
   System.out.println("|                                                                  |"); 
 
+ System.out.println("+------------------------------------------------------------------+"); 
+  System.out.printf("|                            #Tel  :%-31s| \n",customerPhoneNo); 
+  System.out.printf("|                            #Name :%-31s| \n",customerName); 
+  System.out.println("+------------------------------------------------------------------+"); 
+  System.out.println("|              |    QTY     |     Unit Price   |         Price     |"); 
+  System.out.println("+------------------------------------------------------------------+"); 
+  System.out.printf ("|   #Basmathi  |    %-8d|      %-11.2f|       %-13.2f|\n",basamthiQTY, 
+basmathiPrice, basmathiTotal); 
+   
+  System.out.printf ("|   #Dhal      |    %-8d|      %-11.2f|       %-13.2f|\n",dhalQTY, 
+dhalPrice, dhalTotal); 
+   
+  System.out.printf ("|   #Sugar     |    %-8d|      %-11.2f|       %-13.2f|\n",sugarQTY, 
+sugarPrice, sugarTotal); 
+   
+ 
+  System.out.printf ("|   #Highland  |    %-8d|      %-11.2f|       %-13.2f|\n",highlandQTY, 
+highlandPrice, highlandTotal); 
+   
+  System.out.printf ("|   #Yoghurt   |    %-8d|      %-11.2f|       %-13.2f|\n",YoghurtQTY, 
+YoghurtPrice, YoghurtTotal); 
+   
+  System.out.printf ("|   #flour     |    %-8d|      %-11.2f|       %-13.2f|\n",flourQTY, 
+flourPrice, flourTotal); 
+   
+     System.out.printf ("|   #Soap      |    %-8d|      %-11.2f|       %-13.2f|\n",SoapQTY, 
+SoapPrice, SoapTotal); 
+   
+  System.out.println("+------------------------------------------------------------------+"); 
+   
+  System.out.printf("|                           |  Total          |    %-16.2f|\n",total); 
+  System.out.println("+--------------------------+-----------------+---------------------+"); 
+  System.out.printf("|                           |  Discount(10%%)  |    %-16.2f|\n",discount); 
+  System.out.println("+--------------------------+-----------------+---------------------+"); 
+  System.out.printf("|                           |  Price          |    %-16.2f|\n",price); 
+  System.out.println("+------------------------------------------------------------------+"); 
+   
+  System.out.println('\n'); 
+   
+  System.out.print("Enter Cash Amount : "); 
+  double cash = input.nextDouble(); 
+   
+  int change = (int) (cash - price); 
+   
+   
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13.2f|\n","Net Amount", price); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13.2f|\n","Cash", cash); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Change", change); 
+  System.out.println("+----------------+------------------+"); 
+   
+  System.out.println('\n'); 
+   
+
   
    
 
