@@ -68,6 +68,10 @@ class BillPrint{
   double flourTotal = flourPrice * flourQTY; 
   double SoapTotal = SoapPrice * SoapQTY; 
    
+  //Calculate Total 
+  double total = basmathiTotal + dhalTotal + sugarTotal + highlandTotal + YoghurtTotal + flourTotal + SoapTotal; 
+   
+  
 
    
 
