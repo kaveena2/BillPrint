@@ -47,6 +47,17 @@ class BillPrint{
   int SoapQTY = input.nextInt(); 
    
   System.out.println(); 
+
+   //Fix Price 
+  double basmathiPrice = 250.00; 
+  double dhalPrice = 180.00; 
+  double sugarPrice = 150.00; 
+  double highlandPrice = 1200.00; 
+  double YoghurtPrice = 520.00; 
+  double flourPrice = 340.00; 
+  double SoapPrice = 190.00; 
+   
+
    
 
 
