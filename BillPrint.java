@@ -180,7 +180,39 @@ class BillPrint{
   int noOfCoins = r_5 + r_2 + r_1; 
   int noOfNotes = r_5000 + r_2000 + r_1000 + r_500 + r_100 + r_50 + r_20 + r_10;  
    
+    System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13s\n|","Value", "NO"); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 5000", r_5000); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 2000", r_2000); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 1000", r_1000); 
+ 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 500", r_500); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 100", r_100); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 50", r_50); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 20", r_20); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 10", r_10); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 5", r_5); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 2", r_2); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","Rs 1", r_1); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","No Of Notes", noOfNotes); 
+  System.out.println("+----------------+------------------+"); 
+  System.out.printf ("|   %-13s|     %-13d|\n","No of Coins", noOfCoins); 
+  System.out.println("+----------------+------------------+"); 
    
+  System.out.println('\n'); 
+
    
 	
 
