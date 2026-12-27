@@ -78,7 +78,7 @@ class BillPrint{
   //calculate price 
   double price = total - discount; 
    
- System.out.println("+------------------------------------------------------------------+"); 
+  System.out.println("+------------------------------------------------------------------+"); 
   System.out.println("|                 _   __   __           _____ _______              |");  
   System.out.println("|                (_) |  \\ /  |    /\\   |  __ \\__   __|             |"); 
   System.out.println("|                 _  | \\   / |   /  \\  | |__) | | |                |"); 
@@ -88,33 +88,26 @@ class BillPrint{
   System.out.println("|                     225,Galle Road,Panadura.                     |"); 
   System.out.println("|                                                                  |"); 
 
- System.out.println("+------------------------------------------------------------------+"); 
+  System.out.println("+------------------------------------------------------------------+"); 
   System.out.printf("|                            #Tel  :%-31s| \n",customerPhoneNo); 
   System.out.printf("|                            #Name :%-31s| \n",customerName); 
   System.out.println("+------------------------------------------------------------------+"); 
   System.out.println("|              |    QTY     |     Unit Price   |         Price     |"); 
   System.out.println("+------------------------------------------------------------------+"); 
-  System.out.printf ("|   #Basmathi  |    %-8d|      %-11.2f|       %-13.2f|\n",basamthiQTY, 
-basmathiPrice, basmathiTotal); 
+  System.out.printf ("|   #Basmathi  |    %-8d|      %-11.2f|       %-13.2f|\n",basamthiQTY, basmathiPrice, basmathiTotal); 
    
-  System.out.printf ("|   #Dhal      |    %-8d|      %-11.2f|       %-13.2f|\n",dhalQTY, 
-dhalPrice, dhalTotal); 
+  System.out.printf ("|   #Dhal      |    %-8d|      %-11.2f|       %-13.2f|\n",dhalQTY, dhalPrice, dhalTotal); 
    
-  System.out.printf ("|   #Sugar     |    %-8d|      %-11.2f|       %-13.2f|\n",sugarQTY, 
-sugarPrice, sugarTotal); 
+  System.out.printf ("|   #Sugar     |    %-8d|      %-11.2f|       %-13.2f|\n",sugarQTY, sugarPrice, sugarTotal); 
    
  
-  System.out.printf ("|   #Highland  |    %-8d|      %-11.2f|       %-13.2f|\n",highlandQTY, 
-highlandPrice, highlandTotal); 
+  System.out.printf ("|   #Highland  |    %-8d|      %-11.2f|       %-13.2f|\n",highlandQTY, highlandPrice, highlandTotal); 
    
-  System.out.printf ("|   #Yoghurt   |    %-8d|      %-11.2f|       %-13.2f|\n",YoghurtQTY, 
-YoghurtPrice, YoghurtTotal); 
+  System.out.printf ("|   #Yoghurt   |    %-8d|      %-11.2f|       %-13.2f|\n",YoghurtQTY, YoghurtPrice, YoghurtTotal); 
    
-  System.out.printf ("|   #flour     |    %-8d|      %-11.2f|       %-13.2f|\n",flourQTY, 
-flourPrice, flourTotal); 
+  System.out.printf ("|   #flour     |    %-8d|      %-11.2f|       %-13.2f|\n",flourQTY, \flourPrice, flourTotal); 
    
-     System.out.printf ("|   #Soap      |    %-8d|      %-11.2f|       %-13.2f|\n",SoapQTY, 
-SoapPrice, SoapTotal); 
+  System.out.printf ("|   #Soap      |    %-8d|      %-11.2f|       %-13.2f|\n",SoapQTY,SoapPrice, SoapTotal); 
    
   System.out.println("+------------------------------------------------------------------+"); 
    
@@ -142,7 +135,54 @@ SoapPrice, SoapTotal);
   System.out.println("+----------------+------------------+"); 
    
   System.out.println('\n'); 
+
+   //change calculation 
    
+  //change = 5500 
+  int r_5000 = change / 5000; // (5500 / 5000 = 1) 
+  change = change % 5000; // (5500%5000 = 500) 
+   
+  //change = 500 
+ 
+   
+  int r_2000 = change / 2000; //( 500 / 2000 = 0) 
+  change = change % 2000; // (500%2000 = 500) 
+ 
+  //chnage = 500 
+  int r_1000 = change / 1000;  
+  change = change % 1000;  
+   
+  int r_500 = change / 500;  
+  change = change % 500;  
+   
+  int r_100 = change / 100;  
+  change = change % 100;  
+   
+  int r_50 = change / 50;  
+  change = change % 50;  
+   
+  int r_20 = change / 20; 
+    
+  change = change % 20; //-> change % =  20; 
+   
+  int r_10 = change / 10;  
+  change = change % 10;  
+   
+  int r_5 = change / 5;  
+  change = change % 5;  
+   
+  int r_2 = change / 2;  
+  change = change % 2;  
+   
+  int r_1 = change / 1;  
+  change = change % 1;  
+   
+  int noOfCoins = r_5 + r_2 + r_1; 
+  int noOfNotes = r_5000 + r_2000 + r_1000 + r_500 + r_100 + r_50 + r_20 + r_10;  
+   
+   
+   
+	
 
   
    
